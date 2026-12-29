@@ -1,0 +1,8 @@
+Student_ID,Name,Classes_Attended,Quiz,Assignment,Midterm
+1,Good Student,30,18,17,26
+1,Good Student,30,18,17,26
+2,Missing Midterm,25,14,15,
+3,Marks Too High,28,85,15,20
+4,Negative Marks,28,12,-5,20
+5,Text In Marks,abc,12,14,20
+,No ID,20,10,10,15
